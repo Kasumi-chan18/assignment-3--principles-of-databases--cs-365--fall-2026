@@ -11,3 +11,8 @@ SOURCE _02--faculty.sql;
 SOURCE _03--phone.sql;
 SOURCE _04--room.sql;
 SOURCE _05--program.sql;
+
+-- New relational schema constraints.
+SOURCE _06--has_phone.sql
+SOURCE _07--assigned_to_room.sql
+SOURCE _08--directs_program.sql
